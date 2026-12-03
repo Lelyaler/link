@@ -1,4 +1,4 @@
-# LinkFlow — Autonomous Signal & Workflow Orchestration
+# LinkFlow - Autonomous Signal & Workflow Orchestration
 
 > High-performance multi-page enterprise landing website built with semantic HTML5, BEM methodology, modular SCSS, and Vanilla JavaScript. Features seamless 30 FPS canvas boomerang video playback, interactive data calculators, real-time signal simulation playground, and a **98+ Mobile Performance score** on Google Lighthouse.
 
@@ -9,12 +9,12 @@
 ##  Key Highlights & Architectural Features
 
 - **Multi-Page Architecture:**
-  - `index.html` — Hero section with dynamic boomerang video background, platform metrics, and interactive signal simulation.
-  - `process.html` — Architectural deep-dive: ingress, reasoning, and distributed dispatch engine.
-  - `capabilities.html` — Enterprise features: visual composer, SOC2 Type II compliance, and observability.
-  - `pricing.html` — Dynamic signal volume & ROI calculator with monthly/annual toggle.
-  - `about.html` — Mission, leadership team, and global distributed edge infrastructure.
-  - `contact.html` — Technical evaluation form and VIP sandbox access.
+  - `index.html` - Hero section with dynamic boomerang video background, platform metrics, and interactive signal simulation.
+  - `process.html` - Architectural deep-dive: ingress, reasoning, and distributed dispatch engine.
+  - `capabilities.html` - Enterprise features: visual composer, SOC2 Type II compliance, and observability.
+  - `pricing.html` - Dynamic signal volume & ROI calculator with monthly/annual toggle.
+  - `about.html` - Mission, leadership team, and global distributed edge infrastructure.
+  - `contact.html` - Technical evaluation form and VIP sandbox access.
 - **Visual Design & Performance:**
   - **98 Mobile Performance** on Google Lighthouse (FCP 1.3s, LCP 1.3s, TBT 150ms, CLS 0.001).
   - **100 Best Practices & 100 SEO**.
