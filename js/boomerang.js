@@ -110,8 +110,9 @@
     const src = video.dataset.src || video.src;
     if (!src) return;
 
+    video.preload = 'auto';
     video.src = src;
-    video.addEventListener('loadedmetadata', () => {
+    video.addEventListener('loadeddata', () => {
       video.classList.add('is-ready');
       video.play().catch(() => {});
       if (hasVFC) {
@@ -131,9 +132,9 @@
     video.load();
   }
 
-  if (document.readyState === 'complete') {
-    startPipeline();
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', startPipeline, { once: true });
   } else {
-    window.addEventListener('load', startPipeline);
+    startPipeline();
   }
 })();
